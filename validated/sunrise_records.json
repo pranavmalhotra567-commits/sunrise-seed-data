@@ -2,19 +2,55 @@
   {
     "city": "tokyo",
     "local_date": "2026-11-29",
-    "local_sunrise": "06:30",
+    "local_sunrise": "06:31",
     "has_seconds": false,
     "iana_timezone": "Asia/Tokyo",
-    "utc_timestamp_ms": 1795901400000,
-    "candle_open_utc_ms": 1795901400000,
+    "utc_timestamp_ms": 1795901460000,
+    "candle_open_utc_ms": 1795901460000,
     "source": "timeanddate.com",
     "source_url": "https://www.timeanddate.com/sun/japan/tokyo",
     "confirmation_status": "CONFIRMED",
     "crosscheck": {
       "status": "WARNING",
-      "delta_seconds": 51,
+      "delta_seconds": 111,
       "calculated": "06:29:08",
-      "note": "Delta 51s elevated but within tolerance (120s max)"
+      "note": "Delta 111s elevated but within tolerance (120s max)"
+    }
+  },
+  {
+    "city": "london",
+    "local_date": "2026-11-29",
+    "local_sunrise": "07:40",
+    "has_seconds": false,
+    "iana_timezone": "Europe/London",
+    "utc_timestamp_ms": 1795938000000,
+    "candle_open_utc_ms": 1795938000000,
+    "source": "timeanddate.com",
+    "source_url": "https://www.timeanddate.com/sun/uk/london",
+    "confirmation_status": "CONFIRMED",
+    "crosscheck": {
+      "status": "PASS",
+      "delta_seconds": 13,
+      "calculated": "07:39:46",
+      "note": "Delta 13s within acceptable range"
+    }
+  },
+  {
+    "city": "newyork",
+    "local_date": "2026-11-29",
+    "local_sunrise": "06:58",
+    "has_seconds": false,
+    "iana_timezone": "America/New_York",
+    "utc_timestamp_ms": 1795953480000,
+    "candle_open_utc_ms": 1795953480000,
+    "source": "timeanddate.com",
+    "source_url": "https://www.timeanddate.com/sun/usa/new-york",
+    "confirmation_status": "CONFIRMED",
+    "crosscheck": {
+      "status": "PASS",
+      "delta_seconds": 13,
+      "calculated": "06:58:13",
+      "note": "Delta 13s within acceptable range"
     }
   },
   {
