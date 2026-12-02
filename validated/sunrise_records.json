@@ -2,19 +2,19 @@
   {
     "city": "tokyo",
     "local_date": "2026-12-02",
-    "local_sunrise": "06:32",
+    "local_sunrise": "06:33",
     "has_seconds": false,
     "iana_timezone": "Asia/Tokyo",
-    "utc_timestamp_ms": 1796160720000,
-    "candle_open_utc_ms": 1796160720000,
+    "utc_timestamp_ms": 1796160780000,
+    "candle_open_utc_ms": 1796160780000,
     "source": "timeanddate.com",
     "source_url": "https://www.timeanddate.com/sun/japan/tokyo",
     "confirmation_status": "CONFIRMED",
     "crosscheck": {
-      "status": "PASS",
-      "delta_seconds": 6,
+      "status": "WARNING",
+      "delta_seconds": 66,
       "calculated": "06:31:53",
-      "note": "Delta 6s within acceptable range"
+      "note": "Delta 66s elevated but within tolerance (120s max)"
     }
   },
   {
