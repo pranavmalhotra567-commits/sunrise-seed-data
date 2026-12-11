@@ -36,6 +36,24 @@
     }
   },
   {
+    "city": "newyork",
+    "local_date": "2026-12-11",
+    "local_sunrise": "07:09",
+    "has_seconds": false,
+    "iana_timezone": "America/New_York",
+    "utc_timestamp_ms": 1796990940000,
+    "candle_open_utc_ms": 1796990940000,
+    "source": "timeanddate.com",
+    "source_url": "https://www.timeanddate.com/sun/usa/new-york",
+    "confirmation_status": "CONFIRMED",
+    "crosscheck": {
+      "status": "PASS",
+      "delta_seconds": 30,
+      "calculated": "07:09:30",
+      "note": "Delta 30s within acceptable range"
+    }
+  },
+  {
     "city": "tokyo",
     "local_date": "2026-12-10",
     "local_sunrise": "06:39",
