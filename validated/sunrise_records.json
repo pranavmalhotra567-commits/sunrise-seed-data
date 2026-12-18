@@ -18,6 +18,24 @@
     }
   },
   {
+    "city": "london",
+    "local_date": "2026-12-18",
+    "local_sunrise": "08:01",
+    "has_seconds": false,
+    "iana_timezone": "Europe/London",
+    "utc_timestamp_ms": 1797580860000,
+    "candle_open_utc_ms": 1797580860000,
+    "source": "timeanddate.com",
+    "source_url": "https://www.timeanddate.com/sun/uk/london",
+    "confirmation_status": "CONFIRMED",
+    "crosscheck": {
+      "status": "PASS",
+      "delta_seconds": 14,
+      "calculated": "08:00:45",
+      "note": "Delta 14s within acceptable range"
+    }
+  },
+  {
     "city": "tokyo",
     "local_date": "2026-12-17",
     "local_sunrise": "06:44",
