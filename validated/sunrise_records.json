@@ -18,6 +18,42 @@
     }
   },
   {
+    "city": "london",
+    "local_date": "2026-12-21",
+    "local_sunrise": "08:03",
+    "has_seconds": false,
+    "iana_timezone": "Europe/London",
+    "utc_timestamp_ms": 1797840180000,
+    "candle_open_utc_ms": 1797840180000,
+    "source": "timeanddate.com",
+    "source_url": "https://www.timeanddate.com/sun/uk/london",
+    "confirmation_status": "CONFIRMED",
+    "crosscheck": {
+      "status": "PASS",
+      "delta_seconds": 25,
+      "calculated": "08:02:34",
+      "note": "Delta 25s within acceptable range"
+    }
+  },
+  {
+    "city": "newyork",
+    "local_date": "2026-12-21",
+    "local_sunrise": "07:16",
+    "has_seconds": false,
+    "iana_timezone": "America/New_York",
+    "utc_timestamp_ms": 1797855360000,
+    "candle_open_utc_ms": 1797855360000,
+    "source": "timeanddate.com",
+    "source_url": "https://www.timeanddate.com/sun/usa/new-york",
+    "confirmation_status": "CONFIRMED",
+    "crosscheck": {
+      "status": "PASS",
+      "delta_seconds": 7,
+      "calculated": "07:16:07",
+      "note": "Delta 7s within acceptable range"
+    }
+  },
+  {
     "city": "tokyo",
     "local_date": "2026-12-20",
     "local_sunrise": "06:46",
